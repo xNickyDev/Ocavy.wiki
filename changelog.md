@@ -1,7 +1,9 @@
-# August
+# Changelog
+# 2022
+## August
 - Fixed some APIs wasn't working
 
-# Announced Changelog
+## Announced Changelog
 - Added **Reactions** field to `+reaction-info`
 - Fixed `+weather`
 - Added modals for a ticket subject when creating tickets via panel
